@@ -1,0 +1,7 @@
+Quick Summary to do Power BI 
+What to do Status??
+Create 8 Columns	-	done	
+Create 5 Measures	-	done
+Create 5 Visuals	-	done
+Build Dashboard		-	done
+Screenshots		-	done
